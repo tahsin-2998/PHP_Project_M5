@@ -8,10 +8,10 @@ foreach ($strings as $string) {
     $vowel_count = preg_match_all('/[aeiouAEIOU]/', $string);
 
     // Example of reversing a string
-    array_map(function ($string) {
+    function ($string) {
         return strrev($string);
-    }, $strings);
+    };
 
     // Full Output
-    echo "Original string: '$string', Vowel count: $vowel_count, Reversed string: " . "'" . strrev($string) . "'" . "\n";
+    echo "Original String: $string, Vowel Count: $vowel_count, Reversed String: " . strrev($string) . "\n";
 }
